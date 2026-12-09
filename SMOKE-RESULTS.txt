@@ -1,0 +1,8 @@
+PASS: Backend starts and health check succeeds
+PASS: AI and billing off; invitation gate on
+PASS: No invitation rejected
+PASS: Valid invitation creates Basic account
+PASS: Session retrieves synthetic account
+PASS: Unauthenticated owner access rejected
+PASS: Owner runs report with 25 management roles
+PASS: Owner can pause management reports
