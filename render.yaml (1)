@@ -1,0 +1,28 @@
+# Disposable staging beta only: no actual customers, sensitive data, or real billing.
+services:
+  - type: web
+    name: lifehandled-ai-beta
+    runtime: python
+    region: ohio
+    plan: free
+    buildCommand: python -m py_compile server.py operations.py
+    startCommand: python server.py
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: OWNER_ACCESS_TOKEN
+        generateValue: true
+      - key: REGISTRATION_MODE
+        value: invite
+      - key: BETA_INVITE_CODE
+        generateValue: true
+      - key: STRIPE_MODE
+        value: test
+      - key: ENABLE_LIVE_BILLING
+        value: '0'
+      - key: ENABLE_DAILY_OPS
+        value: '0'
+      - key: ENABLE_AI_OPS
+        value: '0'
