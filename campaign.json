@@ -1,0 +1,242 @@
+[
+  {
+    "day": 1,
+    "agent": "DAILY",
+    "channel": "TikTok",
+    "caption": "Too much on your plate? Write down three priorities instead of twenty. We are building LIFEHANDLED AI to help organize everyday life.",
+    "creative": "Film a 15-second screen demo using invented tasks.",
+    "action": "Verify demo link before sharing."
+  },
+  {
+    "day": 2,
+    "agent": "CHEF",
+    "channel": "Instagram",
+    "caption": "Dinner does not need to be another decision marathon. Try planning three simple meals ahead of time. Meet the LIFEHANDLED AI concept.",
+    "creative": "Show a sample three-day meal plan.",
+    "action": "Ask viewers what meal-planning problem they face."
+  },
+  {
+    "day": 3,
+    "agent": "BILLBOT",
+    "channel": "Facebook",
+    "caption": "Bills everywhere? Start with one list of due dates and amounts. LIFEHANDLED AI is being designed to make that easier.",
+    "creative": "Show a fictional bill checklist.",
+    "action": "Invite feedback; never ask for account numbers."
+  },
+  {
+    "day": 4,
+    "agent": "RESUME",
+    "channel": "TikTok",
+    "caption": "Your r\u00e9sum\u00e9 should show what you actually accomplished. Turn a real responsibility into one clear result.",
+    "creative": "Before/after fictional r\u00e9sum\u00e9 bullet.",
+    "action": "Ask which career tool people would use."
+  },
+  {
+    "day": 5,
+    "agent": "FAMILY",
+    "channel": "Instagram",
+    "caption": "One household. Ten different schedules. A weekly plan can make a difference.",
+    "creative": "Show sample household calendar.",
+    "action": "Collect voluntary comments about scheduling."
+  },
+  {
+    "day": 6,
+    "agent": "SIMPLIFY",
+    "channel": "TikTok",
+    "caption": "A big problem feels smaller when you break it into the next three actions.",
+    "creative": "Show an invented task broken down in the demo.",
+    "action": "Record views and meaningful interactions."
+  },
+  {
+    "day": 7,
+    "agent": "CONCIERGE",
+    "channel": "Facebook",
+    "caption": "We are building a single workspace for everyday planning. What would you want your AI assistant to handle first?",
+    "creative": "Explain the preview and its limitations.",
+    "action": "Review feedback and choose top two use cases."
+  },
+  {
+    "day": 8,
+    "agent": "CART",
+    "channel": "TikTok",
+    "caption": "Shopping without a list? Group your groceries by aisle before you go.",
+    "creative": "Show fictional shopping list.",
+    "action": "Compare saves with day 2."
+  },
+  {
+    "day": 9,
+    "agent": "PENNY",
+    "channel": "Instagram",
+    "caption": "A budget begins with knowing what comes in and what goes out. No private account access needed for a sample plan.",
+    "creative": "Demonstrate fictional numbers.",
+    "action": "Ask for feedback, not personal balances."
+  },
+  {
+    "day": 10,
+    "agent": "CHRONOS",
+    "channel": "Facebook",
+    "caption": "Stop trying to keep every appointment in your head. Start with one simple schedule.",
+    "creative": "Show a sample week.",
+    "action": "Clarify that demo does not create appointments."
+  },
+  {
+    "day": 11,
+    "agent": "ORGANIZE",
+    "channel": "TikTok",
+    "caption": "Paperwork piling up? Start with three folders: action, reference and archive.",
+    "creative": "Show a paper-to-checklist example.",
+    "action": "Test a different opening hook."
+  },
+  {
+    "day": 12,
+    "agent": "CAREER",
+    "channel": "Instagram",
+    "caption": "Looking for work? Make a weekly job-search plan with clear next steps.",
+    "creative": "Show an invented search routine.",
+    "action": "Ask which feature helps most."
+  },
+  {
+    "day": 13,
+    "agent": "FIXIT",
+    "channel": "Facebook",
+    "caption": "A little home maintenance planning beats forgetting everything until it breaks.",
+    "creative": "Show safe routine maintenance checklist.",
+    "action": "Avoid hazardous repair claims."
+  },
+  {
+    "day": 14,
+    "agent": "FEEDBACK",
+    "channel": "TikTok",
+    "caption": "If you could hand one everyday task to a digital assistant, what would it be?",
+    "creative": "Direct-to-camera question.",
+    "action": "Count useful responses; summarize themes."
+  },
+  {
+    "day": 15,
+    "agent": "MOTIVATE",
+    "channel": "Instagram",
+    "caption": "Make your next goal small enough to start today.",
+    "creative": "Show a seven-day goal example.",
+    "action": "Compare engagement across topics."
+  },
+  {
+    "day": 16,
+    "agent": "INTERVIEW",
+    "channel": "TikTok",
+    "caption": "Practice your interview answers before the real conversation. Start with one example of solving a problem.",
+    "creative": "Show one sample question and response structure.",
+    "action": "Invite voluntary feedback."
+  },
+  {
+    "day": 17,
+    "agent": "REST",
+    "channel": "Facebook",
+    "caption": "A simple evening routine may make tomorrow easier. Try choosing a consistent wind-down time.",
+    "creative": "Show a general routine checklist.",
+    "action": "Avoid health promises."
+  },
+  {
+    "day": 18,
+    "agent": "HOMEBASE",
+    "channel": "Instagram",
+    "caption": "Sunday reset: choose three chores, prep tomorrow, and clear one cluttered spot.",
+    "creative": "Film three simple household tasks.",
+    "action": "Test saves as a useful signal."
+  },
+  {
+    "day": 19,
+    "agent": "SKILLSET",
+    "channel": "TikTok",
+    "caption": "Want to learn something new? Give yourself a small practice project, not just a playlist of tutorials.",
+    "creative": "Show a fictional learning plan.",
+    "action": "Ask what skill viewers want to learn."
+  },
+  {
+    "day": 20,
+    "agent": "PROFESSOR",
+    "channel": "Facebook",
+    "caption": "Understanding a topic starts with asking better questions.",
+    "creative": "Demonstrate a basic educational example.",
+    "action": "Check example for accuracy."
+  },
+  {
+    "day": 21,
+    "agent": "SAVER",
+    "channel": "Instagram",
+    "caption": "Review recurring subscriptions you no longer use. Check cancellation terms before making changes.",
+    "creative": "Show fictional subscription list.",
+    "action": "Avoid claiming guaranteed savings."
+  },
+  {
+    "day": 22,
+    "agent": "DEALFINDER",
+    "channel": "TikTok",
+    "caption": "The cheapest option is not always the best value. Compare total cost, features and return policy.",
+    "creative": "Compare two invented offers.",
+    "action": "Label all examples fictional."
+  },
+  {
+    "day": 23,
+    "agent": "FIT",
+    "channel": "Instagram",
+    "caption": "Start with movement that fits your ability and schedule. Small steps count.",
+    "creative": "Show a generic habit checklist.",
+    "action": "Avoid personalized medical or fitness advice."
+  },
+  {
+    "day": 24,
+    "agent": "NUTRI",
+    "channel": "Facebook",
+    "caption": "Plan a varied grocery list before the week starts.",
+    "creative": "Show sample meal ingredients.",
+    "action": "Avoid diet cure claims."
+  },
+  {
+    "day": 25,
+    "agent": "REMIND",
+    "channel": "TikTok",
+    "caption": "Write down the deadline before you forget it. A checklist is a useful first step.",
+    "creative": "Show an invented deadline checklist.",
+    "action": "Clarify no automatic alerts in preview."
+  },
+  {
+    "day": 26,
+    "agent": "CLOSER",
+    "channel": "Facebook",
+    "caption": "One workspace, three planned memberships: Basic free, Pro $9.99/month and Family $19.99/month. Paid service is not yet open.",
+    "creative": "Show pricing screen with preview label.",
+    "action": "Measure interest without charging anyone."
+  },
+  {
+    "day": 27,
+    "agent": "SUPPORT",
+    "channel": "Instagram",
+    "caption": "What does LIFEHANDLED AI do today? The preview shows example planning tools. Live AI and paid subscriptions are still being prepared.",
+    "creative": "Answer three common preview questions.",
+    "action": "Log recurring questions."
+  },
+  {
+    "day": 28,
+    "agent": "STUDIO",
+    "channel": "TikTok",
+    "caption": "Meet the idea behind LIFEHANDLED AI: 25 customer specialists and a separate 25-role business operations team.",
+    "creative": "Show the roster; label proposed live operation.",
+    "action": "Compare retention with simpler feature demos."
+  },
+  {
+    "day": 29,
+    "agent": "PULSE",
+    "channel": "Facebook",
+    "caption": "Help shape a more useful everyday assistant. Which feature should be tested first: planning, household organization or career support?",
+    "creative": "Post a simple poll.",
+    "action": "Review aggregate results."
+  },
+  {
+    "day": 30,
+    "agent": "ATLAS",
+    "channel": "Instagram",
+    "caption": "Thirty days of testing ideas. Now it is time to listen, improve and make everyday help more useful.",
+    "creative": "Share only real findings or say testing continues.",
+    "action": "Review results and decide whether to run private beta."
+  }
+]
