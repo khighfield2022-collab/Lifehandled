@@ -1,0 +1,244 @@
+test_owner (test_launch.Launch.test_owner) ... 127.0.0.1 - - [09/Dec/2026 11:23:10] "GET /api/owner HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "GET /api/owner HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/owner/run HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/owner/run HTTP/1.1" 200 -
+ok
+test_register_and_usage (test_launch.Launch.test_register_and_usage) ... 127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/agent HTTP/1.1" 429 -
+ok
+test_signature (test_launch.Launch.test_signature) ... ok
+test_webhook_replay (test_launch.Launch.test_webhook_replay) ... 127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/stripe/webhook HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:10] "POST /api/stripe/webhook HTTP/1.1" 200 -
+ok
+test_ai_operations_and_cache (test_launch.PhaseThree.test_ai_operations_and_cache) ... ok
+test_health (test_launch.PhaseThree.test_health) ... 127.0.0.1 - - [09/Dec/2026 11:23:11] "GET /healthz HTTP/1.1" 200 -
+ok
+test_invalid_ai_fallback (test_launch.PhaseThree.test_invalid_ai_fallback) ... ok
+test_checkout_and_duplicate (test_billing.BillingTests.test_checkout_and_duplicate) ... 127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/checkout HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/checkout HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "GET /api/me HTTP/1.1" 200 -
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538210e50>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382114e0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382113f0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382116c0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382117b0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382118a0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211990>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382115d0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211a80>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211c60>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211d50>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211e40>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211f30>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212020>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382126b0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382127a0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212890>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212980>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212a70>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212b60>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382125c0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212c50>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212d40>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213100>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382131f0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382132e0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213010>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382133d0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382134c0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212e30>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212f20>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382135b0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382124d0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382136a0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211300>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538212200>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5382123e0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538211b70>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213a60>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213790>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213880>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213970>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213d30>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff538213e20>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0310>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0400>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e04f0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e05e0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e06d0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e07c0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e08b0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e09a0>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0a90>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0b80>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0c70>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0d60>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0e50>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e0f40>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e1030>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/lifehandled-deploy/server.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ff5380e1120>
+  for p,price in PRICES.items():
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/checkout HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/portal HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "GET /api/me HTTP/1.1" 200 -
+ok
+test_prices (test_billing.BillingTests.test_prices) ... ok
+test_old_cache_migrated (test_agents.Agents.test_old_cache_migrated) ... ok
+test_roster_matches_both_interfaces (test_agents.Agents.test_roster_matches_both_interfaces) ... ok
+test_review_and_pause (test_controls.Controls.test_review_and_pause) ... 127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/pause HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/pause HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "GET /api/owner HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/run HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/pause HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/run HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/decision HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/decision HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "GET /api/owner HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/decision HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:12] "POST /api/owner/pause HTTP/1.1" 200 -
+ok
+test_campaign_controls (test_growth.Growth.test_campaign_controls) ... 127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/owner/campaign HTTP/1.1" 401 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/owner/campaign HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/owner/campaign HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/owner/campaign HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "GET /api/owner HTTP/1.1" 200 -
+ok
+test_invite_registration (test_beta.Beta.test_invite_registration) ... 127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/register HTTP/1.1" 403 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/register HTTP/1.1" 403 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/register HTTP/1.1" 403 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 11:23:13] "POST /api/login HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.321s
+
+OK
